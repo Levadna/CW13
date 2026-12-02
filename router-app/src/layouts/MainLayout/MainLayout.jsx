@@ -36,6 +36,11 @@ function MainLayout() {
                     <Outlet />
                 </div>
             </main>
+            <footer className="footer">
+                <div className="content has-text-centered">
+                    <p>Книга рецептів</p>
+                </div>
+            </footer>
         </>
     )
 }
